@@ -1,0 +1,27 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Avenir Next', Avenir, 'Segoe UI Variable Text', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+  --color-bund: #eef3f3;
+  --color-flade: #ffffff;
+  --color-streg: #cbd8d9;
+  --color-kant: #6c8285;
+  --color-blaek: #14272a;
+  --color-daempet: #4a5f62;
+  --color-hav: #0b4f56;
+  --color-hav-lys: #d5e7e8;
+  --color-sol: #ffd166;
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+  }
+  body {
+    @apply bg-bund font-sans text-base text-blaek antialiased;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-hav);
+    outline-offset: 2px;
+  }
+}
